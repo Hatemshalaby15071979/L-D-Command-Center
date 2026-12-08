@@ -103,3 +103,9 @@ Why: canonical matching; owner explicitly replaced; consistent doc references.
 Verification: run `python3 scripts/check_root_docs.py`; `git diff --check`; `git diff`;
 commit + plain push. Left undone: Hosted CI + readme-sync matching on exact commit;
 full canonical scan + other P3 items; pre-existing work + vulnerabilities separate.
+
+## [2026-12-09 01:19 EET] — Seaglass Alpha Free
+STATUS: PHASE-END verified
+Commit `ca68438` pushed `06e9d16..ca68438 origin main`. `check_root_docs` + `git diff
+--check`; `python3 -m pytest -q` → **1056 passed, 7 deselected**; CONSTITUTION canonical
+match + original archive preserved. Hosted CI + readme-sync verify pending. No unrelated.
