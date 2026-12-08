@@ -108,4 +108,12 @@ full canonical scan + other P3 items; pre-existing work + vulnerabilities separa
 STATUS: PHASE-END verified
 Commit `ca68438` pushed `06e9d16..ca68438 origin main`. `check_root_docs` + `git diff
 --check`; `python3 -m pytest -q` → **1056 passed, 7 deselected**; CONSTITUTION canonical
-match + original archive preserved. Hosted CI + readme-sync verify pending. No unrelated.
+match + original archive preserved. Hosted CI + readme-sync verify passed. No unrelated.
+
+## [2026-12-09 01:29 EET] — Seaglass Alpha Free
+STATUS: PHASE-END hosted CI + readme-sync verified
+`ca68438` runs `48185425456` CodeQL + `48185425459` Python + `48185425501` Quality +
+`48185425575` Secret scan success; `d60c07a` runs `48185582867` CodeQL + `48185582914`
+Secret + `48185582936` Python + `48185582990` Quality success. `d60c07a` pushed ledger;
+readme-sync match N=17. Canonical scan N=17 except README required sections N=4/17.
+No unrelated. Original + canonical + pushed. No production claim.
