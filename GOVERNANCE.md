@@ -1,8 +1,10 @@
 # GOVERNANCE.md — Operating Policy & Repo Map for L&D Command Center
 
-> Companion to `CONSTITUTION.md` (this project's own engineering constitution) and
-> `AGENTS.md` (the agent charter). Read all three before acting. This file may be updated
-> by any agent **as a logged governance change**; the CONSTITUTION is owner-only.
+> Companion to `CONSTITUTION.md` (the shared canonical engineering philosophy and
+> clean-code policy) and `AGENTS.md` (the agent charter). Read all three before acting.
+> This file may be updated by any agent **as a logged governance change**; CONSTITUTION
+> itself is owner-only. The replaced project-specific constitution is preserved in
+> `docs/archive/CONSTITUTION-pre-canonical-2026-12-09.md`.
 
 ## 1. Repository map
 
@@ -31,7 +33,7 @@ no hosted service, no account and no telemetry.
 |---|---|---|
 | `README.md` | required | The single source of truth for a reader: what this is, how to run it, what it needs. Carries the Helix Solutions logo. |
 | `AGENTS.md` | required | Agent charter and the rules a session must follow. |
-| `CONSTITUTION.md` | required | This project's own engineering constitution, written before the portfolio text existed. It outranks the portfolio constitution here; it is owner-only and amended only by a logged owner decision (its section 5). |
+| `CONSTITUTION.md` | required | Byte-identical shared canonical engineering philosophy + clean-code policy; owner-only; original project-specific text preserved in `docs/archive/`. |
 | `GOVERNANCE.md` | required | This file: repo map, documentation policy, status-truth policy, archiving rules. |
 | `CONTEXT.md` | required | The living domain glossary. Code comments and engine READMEs cite it by name, so it stays at the root. |
 | `CHANGELOG.md` | standard | Dated, user-visible changes. |

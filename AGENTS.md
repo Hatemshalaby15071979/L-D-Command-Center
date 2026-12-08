@@ -78,3 +78,28 @@ the ledger of record.
 
 Left undone: Nothing. `python3 scripts/check_root_docs.py` passes (8 table rows, 8 allowed
 root documents); the offline suite reports 1056 passed, 7 deselected.
+
+## [2026-12-09 01:06 EET] — Seaglass Alpha Free
+
+Task: P3-C workspace conflict resolution. Replace noncanonical `CONSTITUTION.md` with
+byte-identical shared canonical; preserve original at `docs/archive/
+CONSTITUTION-pre-canonical-2026-12-09.md`; no other governance rewriting; matching Assay
+README sample assessed; verify; commit + push; update root `agents.md`.
+Touched (planned): `CONSTITUTION.md`; `docs/archive/CONSTITUTION-pre-canonical-2026-
+12-09.md`; `AGENTS.md`. Original constitution not deleted; no unrelated pre-existing work;
+no force/reset/rebase rewrite; no secrets. Owner explicitly authorised replacing
+noncanonical constitutions in live chat 2026-12-09. Sensitive: plain `git push origin
+main` after checks + CI on exact commit.
+Why: shared house matching; canonical source `Repos_Readmes/governance-canonical/templates/
+CONSTITUTION.md`; preserve reversible history; don't silently drop former project rules.
+Left undone at sign-in: verification + remote checkpoint.
+
+## [2026-12-09 01:17 EET] — Seaglass Alpha Free
+
+Task: verification + commit + push; append phase.
+Touched: `CONSTITUTION.md`; `docs/archive/CONSTITUTION-pre-canonical-2026-12-09.md`;
+`GOVERNANCE.md` references; `AGENTS.md`. Original CONSTITUTION preserved. No unrelated.
+Why: canonical matching; owner explicitly replaced; consistent doc references.
+Verification: run `python3 scripts/check_root_docs.py`; `git diff --check`; `git diff`;
+commit + plain push. Left undone: Hosted CI + readme-sync matching on exact commit;
+full canonical scan + other P3 items; pre-existing work + vulnerabilities separate.
