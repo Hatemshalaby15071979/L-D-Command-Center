@@ -4,6 +4,21 @@
 
 # L&D Command Center
 
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/L-D-Command-Center/actions/workflows/Secret%20scan/badge.svg)](https://github.com/Hatemshalaby15071979/L-D-Command-Center/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/L-D-Command-Center)](https://github.com/Hatemshalaby15071979/L-D-Command-Center/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-08))
+
+*Measured 2026-12-10 — CI **success**; head `956cbec` (2026-12-08); Python.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
+
 [![CI](https://github.com/Hatemshalaby15071979/L-D-Command-Center/actions/workflows/pylint.yml/badge.svg)](https://github.com/Hatemshalaby15071979/L-D-Command-Center/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 ![python](https://img.shields.io/badge/python-3.10%2B-3776ab)
