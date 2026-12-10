@@ -35,7 +35,7 @@
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
-## What it is
+## What this is and why it's here
 
 L&D Command Center is a desktop app for learning languages, preparing for exams,
 and working on your career. It runs entirely on your machine. There is no account
